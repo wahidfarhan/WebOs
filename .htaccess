@@ -1,0 +1,8 @@
+# Block direct access to SQLite database files
+<Files "*.sqlite">
+    Order deny,allow
+    Deny from all
+</Files>
+
+# Disable directory listing
+Options -Indexes
